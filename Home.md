@@ -1,4 +1,4 @@
-# Welcome to the Template Python Launcher & Packager wiki!
+# [Welcome to the Template Python Launcher & Packager Wiki!](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki)
 This repository is maintained by the Scoliidae Organization.
 
 ---
