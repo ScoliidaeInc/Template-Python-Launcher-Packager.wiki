@@ -1,6 +1,6 @@
  # 1. [Welcome Page](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki#welcome-to-the-template-python-launcher--packager-wiki)
  # 2. [Table of Contents](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/Table-of-Contents)
- #  3. License
+ #  3. [License](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/License)
  #  4. Security
  #  5. Setting Up
  #  6. Using the API
