@@ -1,3 +1,4 @@
+<h1>Projects Involved:</h1>
 <details>
 <summary style="text-align:center; font-weight:bold;font-size:1em;"> <!-- Header of sidebar --!>
 <a href="https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/" target="_blank">
