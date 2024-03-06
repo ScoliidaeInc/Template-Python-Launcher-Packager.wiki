@@ -1,4 +1,4 @@
- # 1. [Welcome Page](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki)
+ # 1. [Welcome Page](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/Table-of-Contents/..)
  # 2. [Table of Contents](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/Table-of-Contents)
  #  3. [License](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/License)
  #  4. [Security](https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/security/policy)
