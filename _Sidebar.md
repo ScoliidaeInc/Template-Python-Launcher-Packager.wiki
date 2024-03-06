@@ -1,9 +1,7 @@
-<base href="https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/">
-
 <h1>Projects Involved:</h1>
 <details title="Toggle table of contents">
     <summary style="text-align:center; font-weight:bold;font-size:1em;"> <!-- Header of sidebar --!>
-        <a target="_blank" title="">
+        <a href="https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/" title="">
             :bulb: Supported Plug-Ins
         </a>
     </summary>
