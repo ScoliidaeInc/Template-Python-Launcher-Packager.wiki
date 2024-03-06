@@ -1,5 +1,5 @@
 <h1>Projects Involved:</h1>
-<details>
+<details alt="Toggle table of contents">
 <summary style="text-align:center; font-weight:bold;font-size:1em;"> <!-- Header of sidebar --!>
 <a href="https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/" target="_blank">
 :bulb: Supported Plug-Ins
@@ -14,7 +14,7 @@ Only add finished **PUBLIC** products.
 <ul><li> </li></ul>
 </details>
 
-<details>
+<details alt="Toggle table of contents">
 <summary style="text-align:center; font-weight:bold;font-size:1em;"> <!-- Header of sidebar --!>
 <a href="https://github.com/ScoliidaeInc/Template-Python-Launcher-Packager/wiki/" target="_blank">
 :electric_plug: Projects using this Repository
